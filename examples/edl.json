@@ -1,0 +1,14 @@
+{
+  "fps": 30,
+  "size": [1080, 1920],
+  "sources": { "C01": "../C01.MP4", "C02": "../C02.MP4" },
+  "ranges": [
+    { "source": "C02", "start": 14.20, "end": 17.05, "vf": "crop=608:1080:520:0", "beat": "KANCA",
+      "quote": "Balonlar havalanıyor!", "reason": "En güçlü an, 3 sn içinde ilgi çeker" },
+    { "source": "C01", "start": 2.42, "end": 9.10, "vf": "crop=608:1080:400:0", "af": "highpass=f=80",
+      "beat": "GİRİŞ", "quote": "Merhaba arkadaşlar, bugün Kapadokya'dayız.", "reason": "İkinci çekim, sürçme yok" },
+    { "source": "C02", "start": 31.60, "end": 38.40, "vf": "crop=608:1080:'480+80*min(t/3,1)':0",
+      "beat": "MANZARA", "reason": "Konu sağa yürüyor, kadraj yumuşakça takip ediyor" }
+  ],
+  "grade": "eq=contrast=1.05:saturation=1.05"
+}

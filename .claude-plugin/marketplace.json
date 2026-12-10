@@ -1,0 +1,12 @@
+{
+  "name": "vlog-kurgu",
+  "owner": { "name": "zeusgromx" },
+  "metadata": { "description": "Yapay zekâ ajanlarıyla Türkçe vlog kurgusu." },
+  "plugins": [
+    {
+      "name": "vlog-kurgu",
+      "source": "./plugins/vlog-kurgu",
+      "description": "Ham vlog görüntüsünü döküm üzerinden kurgular: kesim, ses, renk, dikey kırpma, altyazı, Shorts."
+    }
+  ]
+}

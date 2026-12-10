@@ -1,0 +1,8 @@
+{
+  "name": "vlog-kurgu",
+  "private": true,
+  "type": "module",
+  "description": "Repo içi test komutları. Skill'in kendisi plugins/vlog-kurgu altındadır.",
+  "scripts": { "test": "node --test test/uctan-uca.test.mjs" },
+  "engines": { "node": ">=20" }
+}
