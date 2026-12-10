@@ -1,4 +1,4 @@
-# 🎬 vlog-kurgu
+# 🎬 video-use-turkish
 
 **Ham vlog görüntünü yapay zekâ ajanına ver, kurgusunu birlikte yapın.**
 
@@ -48,15 +48,15 @@ dinleyemediğini bilir: müzik ritmi ve duygu zamanlamasında son söz senindir.
 ### Claude Code
 
 ```
-/plugin marketplace add zeusgromx/vlog-kurgu
+/plugin marketplace add zeusgromx/video-use-turkish
 /plugin install vlog-kurgu@vlog-kurgu
 ```
 
 ya da elle:
 
 ```bash
-git clone https://github.com/zeusgromx/vlog-kurgu
-cp -r vlog-kurgu/plugins/vlog-kurgu/skills/vlog-kurgu ~/.claude/skills/
+git clone https://github.com/zeusgromx/video-use-turkish
+cp -r video-use-turkish/plugins/vlog-kurgu/skills/vlog-kurgu ~/.claude/skills/
 ```
 
 ### Diğer ajanlar (Codex, Cursor, Gemini CLI…)
@@ -88,7 +88,7 @@ Skill'in kullandığı araçları elle de çalıştırabilirsin:
   ediliyor** (`npm test`; CI'da her değişiklikte çalışır): öbekleme, kesim süresi, dikey
   çıktı, ses seviyesi, kesilen sözlerin gerçekten çıkması ve altyazı zamanlaması.
 - **Gerçek bir vlog üzerinde henüz kapsamlı denenmedi.** İlk denemende kısa bir klip ile
-  başla ve sonucu [issue olarak](https://github.com/zeusgromx/vlog-kurgu/issues) paylaş.
+  başla ve sonucu [issue olarak](https://github.com/zeusgromx/video-use-turkish/issues) paylaş.
 - Otomatik yüz takibi yok; dikey kırpmada ajan kareye bakıp kadrajı kendisi belirler.
 
 ## Katkı

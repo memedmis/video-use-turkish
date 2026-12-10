@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "Ham vlog görüntüsünü döküm üzerinden kurgulayan Türkçe skill: kesim, ses temizleme, renk, dikey kırpma, altyazı, Shorts. browser-use/video-use uyarlaması.",
   "author": { "name": "zeusgromx" },
-  "homepage": "https://github.com/zeusgromx/vlog-kurgu",
-  "repository": "https://github.com/zeusgromx/vlog-kurgu",
+  "homepage": "https://github.com/zeusgromx/video-use-turkish",
+  "repository": "https://github.com/zeusgromx/video-use-turkish",
   "license": "MIT",
   "keywords": ["video", "vlog", "kurgu", "ffmpeg", "shorts", "altyazi", "turkce", "skill"]
 }
