@@ -12,6 +12,11 @@ altyazı ekler ve vlogdan Shorts/Reels çıkarır. Her adımda kararı sana sora
 > gerektirmeyen Node.js araçları, ElevenLabs'e ek olarak ücretsiz yerel Whisper desteği,
 > Türkçe altyazı üretimi. İngilizce ve daha kapsamlı bir araç arıyorsan orijinaline bak.
 
+![vlog-kurgu demo: 12 saniyelik ham çekimden sessizliği ve "eee şey"i kesip altyazılı dikey 6 saniyelik video çıkarma](assets/demo.gif)
+
+<sub>Sentetik test çekimi; kurgu, kırpma ve altyazı repodaki araçların düzenlenmemiş çıktısıdır.
+Yeniden üretmek için: `uv run --with pillow python demo/gif-yap.py`</sub>
+
 [English](#english)
 
 ## Nasıl çalışır?
