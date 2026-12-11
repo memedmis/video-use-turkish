@@ -52,6 +52,8 @@ dinleyemediğini bilir: müzik ritmi ve duygu zamanlamasında son söz senindir.
 /plugin install vlog-kurgu@vlog-kurgu
 ```
 
+> **Not:** `@` işaretinden sonraki ad repo adı (`video-use-turkish`) değil, eklenti kataloğunun adıdır (`vlog-kurgu`). Bu ad `.claude-plugin/marketplace.json` dosyasındaki `name` alanından gelir. Kurulu katalogları `/plugin marketplace list` ile görebilirsin ([#1](https://github.com/zeusgromx/video-use-turkish/issues/1)).
+
 ya da elle:
 
 ```bash
